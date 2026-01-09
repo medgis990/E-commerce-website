@@ -1,0 +1,8 @@
+{
+  "name": "Medox - Premium Wellness E-Commerce",
+  "description": "A sophisticated wellness and health e-commerce platform featuring an AI-powered health consultant and a seamless shopping experience.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
